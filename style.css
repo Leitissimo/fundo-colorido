@@ -1,0 +1,35 @@
+:root {
+    --color: #ffffff;
+    --color2: #ffffff;
+    --color3: #000000;
+}
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color);
+}
+
+button {
+    font-family: bebas-neue;
+    font-weight: bold;
+    font-size: xx-large;
+    background-color: var(--color2);
+    color: var(--color3);
+    width: 100px;
+    height: 100px;
+}
